@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motoloc's Chablais — Location de Motos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Barlow+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Loader ─────────────────────────────────────────────────────────── -->
+  <div id="loader">
+    <img class="loader-logo" src="brand_assets/Motoloc%27s%20Chablais.webp" alt="Motoloc's Chablais" />
+    <div class="loader-track">
+      <div id="loader-bar"></div>
+    </div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- ── Fixed Header ───────────────────────────────────────────────────── -->
+  <header class="site-header">
+    <a class="site-logo" href="#">
+      <img src="brand_assets/Motoloc%27s%20Chablais.webp" alt="Motoloc's Chablais" />
+    </a>
+    <nav class="site-nav">
+      <a href="https://www.motolocs-chablais.ch/location" target="_blank">Location</a>
+      <a href="https://www.motolocs-chablais.ch/occasions" target="_blank">Occasions</a>
+      <a href="https://www.motolocs-chablais.ch/contactez-nous" target="_blank" class="nav-cta">Réserver</a>
+    </nav>
+  </header>
+
+  <!-- ── Hero ───────────────────────────────────────────────────────────── -->
+  <section class="hero-standalone" id="hero">
+    <div class="hero-inner">
+
+      <!-- Badge -->
+      <div class="hero-badge hero-word">
+        <span>Vouvry · Valais · Suisse</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+
+      <!-- Heading -->
+      <h1 class="hero-heading hero-word">
+        <span class="hero-heading-static">Location de motos</span>
+      </h1>
+
+      <!-- Tagline -->
+      <p class="hero-tagline hero-word">Louer, acheter, essayer — notre flotte couvre tous les niveaux et toutes les envies, du Chablais valaisan au vaudois.</p>
+
+      <!-- Byline -->
+      <p class="hero-byline hero-word">Motolocs Chablais by PuteNegre1</p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-buttons hero-word">
+        <a href="https://www.motolocs-chablais.ch/contactez-nous" target="_blank" class="btn btn-outline">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.92 1.17h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Nous appeler
+        </a>
+        <a href="https://www.motolocs-chablais.ch/location" target="_blank" class="btn btn-primary">
+          Réserver maintenant
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-label">Défiler</span>
+      <div class="scroll-arrow">
+        <svg width="14" height="20" viewBox="0 0 14 20" fill="none">
+          <path d="M7 0v18M1 12l6 7 6-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Canvas ─────────────────────────────────────────────────────────── -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- ── Dark Overlay ───────────────────────────────────────────────────── -->
+  <div id="dark-overlay"></div>
+
+  <!-- marquee removed -->
+
+  <!-- ── Scroll Container ───────────────────────────────────────────────── -->
+  <div id="scroll-container">
+
+    <!-- 001 / La Location — slide-left, 12–26% -->
+    <section class="scroll-section section-content align-left"
+             data-enter="12" data-leave="26" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">001 / La Location</span>
+        <h2 class="section-heading">Louez en ligne.<br>Sans caution.</h2>
+        <p class="section-body">Choisissez votre moto, connectez-vous, payez en ligne ou sur place — par carte, virement ou cash. Récupérez à Vouvry. Quatre étapes, zéro complication.</p>
+        <ul class="section-steps">
+          <li><span class="step-num">01</span>Choisissez votre moto</li>
+          <li><span class="step-num">02</span>Connectez-vous</li>
+          <li><span class="step-num">03</span>Payez en ligne</li>
+          <li><span class="step-num">04</span>Récupérez à Vouvry</li>
+        </ul>
+        <p class="section-note">Réservation 100% en ligne — disponible 24h/24</p>
+      </div>
+    </section>
+
+    <!-- 002 / Le Chablais — slide-right, 28–42% -->
+    <section class="scroll-section section-content align-right"
+             data-enter="28" data-leave="42" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">002 / Le Chablais</span>
+        <h2 class="section-heading">40+ communes.<br>Une région.</h2>
+        <p class="section-body">De Montreux à Champéry, de Monthey à Aigle — nous couvrons tout le Chablais valaisan et vaudois. Vouvry, Monthey, Aigle, Bex, Villeneuve, Saint-Gingolph et bien plus.</p>
+        <p class="section-note">Chablais valaisan · Chablais vaudois</p>
+      </div>
+    </section>
+
+    <!-- 003 / La Flotte — scale-up, 44–56% -->
+    <section class="scroll-section section-content align-left"
+             data-enter="44" data-leave="56" data-animation="scale-up">
+      <div class="section-inner">
+        <span class="section-label">003 / La Flotte</span>
+        <h2 class="section-heading">La moto<br>qu'il vous faut.</h2>
+        <p class="section-body">De la 50cc à la Honda Shadow 750, en passant par les catégories A1 (11kW) et A2 (35kW) — notre flotte couvre tous les niveaux et toutes les envies.</p>
+        <div class="fleet-tags">
+          <span class="fleet-tag">Honda Shadow 750</span>
+          <span class="fleet-tag">A2 · 35kW</span>
+          <span class="fleet-tag">A1 · 11kW</span>
+          <span class="fleet-tag">125cc</span>
+          <span class="fleet-tag">50cc</span>
+        </div>
+        <p class="section-note">Formation A1/A2 — heures avec instructeur certifié</p>
+      </div>
+    </section>
+
+    <!-- Stats — stagger-up + dark overlay, 57–72% -->
+    <section class="scroll-section section-stats"
+             data-enter="57" data-leave="72" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="10000000" data-decimals="0">0</span>
+          <span class="stat-suffix">+ CHF</span>
+          <span class="stat-label">de caution</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="100" data-decimals="0">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Communes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="100" data-decimals="0">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">En ligne</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 004 / Les Occasions — rotate-in, 74–84% -->
+    <section class="scroll-section section-content align-right"
+             data-enter="74" data-leave="84" data-animation="rotate-in">
+      <div class="section-inner">
+        <span class="section-label">004 / Les Occasions</span>
+        <h2 class="section-heading">Louer.<br>Acheter. Essayer.</h2>
+        <p class="section-body">Envie de vous laisser tenter ? Notre catalogue de motos d'occasion est régulièrement renouvelé. Essayez avant d'acheter — ou louez simplement pour le plaisir.</p>
+        <p class="section-note">Catalogue occasions disponible sur motolocs-chablais.ch</p>
+      </div>
+    </section>
+
+    <!-- CTA — clip-reveal, 86–96%, persists -->
+    <section class="scroll-section section-cta align-left"
+             data-enter="86" data-leave="96" data-animation="clip-reveal"
+             data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">005 / Réservation</span>
+        <h2 class="section-heading cta-heading">Prêt à<br>rouler ?</h2>
+        <p class="section-body cta-sub">Chaque trajet mérite d'être mémorable. Réservez votre moto dès maintenant — sans caution, sans complication.</p>
+        <div class="cta-buttons">
+          <a href="https://www.motolocs-chablais.ch/location" target="_blank" class="cta-button cta-button--primary">Choisir ma moto</a>
+          <a href="https://www.motolocs-chablais.ch/occasions" target="_blank" class="cta-button cta-button--secondary">Occasions</a>
+          <a href="https://www.motolocs-chablais.ch/contactez-nous" target="_blank" class="cta-button cta-button--secondary">Nous contacter</a>
+        </div>
+        <p class="section-note">motolocs.chablais@gmail.com &nbsp;·&nbsp; +41 79 913 17 75</p>
+      </div>
+    </section>
+
+  </div><!-- /scroll-container -->
+
+  <!-- ── Credit ────────────────────────────────────────────────────────── -->
+  <div class="site-credit">Motolocs Chablais by PuteNegre1</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
